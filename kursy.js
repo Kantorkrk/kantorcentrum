@@ -334,7 +334,7 @@ const currencies = [
     code: "MAD Dirham marokański",
     flag: "🇲🇦",
     buy: 0.421,
-    sell: 0.463
+    sell: 0.462
 },
 {
     code: "MDL Lej mołdawski",
@@ -471,8 +471,8 @@ const currencies = [
     {
     code: "SGD",
     flag: "🇸🇬",
-    buy: 2.98,
-    sell: 3.197
+    buy: 3.02,
+    sell: 3.23
 },
 {
     code: "THB",
