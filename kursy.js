@@ -477,8 +477,8 @@ const currencies = [
 {
     code: "THB",
     flag: "🇹🇭",
-    buy: 0.116,
-    sell: 0.1248
+    buy: 0.1205,
+    sell: 0.1257
 },
 {
     code: "TJS",
