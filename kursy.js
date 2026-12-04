@@ -14,14 +14,14 @@ const currencies = [
     {
         code: "USD Dolar od 2009",
         flag: "🇺🇸",
-        buy: 4.02,
-        sell: 4.099
+        buy: 4.05,
+        sell: 4.118
     },
      {
         code: "USD old",
         flag: "🇺🇸",
-        buy: 4.01,
-        sell: 4.078
+        buy: 4.02,
+        sell: 4.099
     },
 {
         code: "USD 1$,2$ ",
@@ -32,32 +32,32 @@ const currencies = [
     {
         code: "GBP Funt brytyjski",
         flag: "🇬🇧",
-        buy: 5.26,
-        sell: 5.347
+        buy: 5.265,
+        sell: 5.346
     },
     {
         code: "CHF Frank szwajcarski",
         flag: "🇨🇭",
         buy: 4.77,
-        sell: 4.885
+        sell: 4.866
     },
     {
         code: "AUD Dolar australijski ",
         flag: "🇦🇺",
-        buy: 2.655, 
+        buy: 2.66, 
         sell: 2.739
     },
     {
         code: "CAD Dolar kanadyjski",
         flag: "🇨🇦",
-        buy: 2.81,
-        sell: 2.888
+        buy: 2.825,
+        sell: 2.895
     },
     {
         code: "CZK Korona czeska ",
         flag: "🇨🇿",
         buy: 0.1771,
-        sell: 0.1829
+        sell: 0.1833
     },
     {
         code: "DKK Korona duńska",
@@ -68,14 +68,14 @@ const currencies = [
     {
         code: "NOK Korona norweska",
         flag: "🇳🇴",
-        buy: 0.352,
-        sell: 0.368
+        buy: 0.353,
+        sell: 0.3685
     },
     {
         code: "SEK Korona szwedzka ",
         flag: "🇸🇪",
         buy: 0.346,
-        sell: 0.372
+        sell: 0.373
     },
     {
         code: "HUF Forint Węgry",
