@@ -525,8 +525,8 @@ const currencies = [
 {
     code: "UAH",
     flag: "🇺🇦",
-    buy: 0.0804,
-    sell: 0.0857
+    buy: 0.0814,
+    sell: 0.0893
 },
 {
     code: "UYU",
