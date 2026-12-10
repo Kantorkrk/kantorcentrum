@@ -8,8 +8,8 @@ const currencies = [
      {
         code: "EUR >10k EURO",
         flag: "🇪🇺",
-        buy: 4.405,
-        sell: 4.459
+        buy: 4.41,
+        sell: 4.464
     },
     {
         code: "USD Dolar od 2009",
@@ -26,14 +26,14 @@ const currencies = [
 {
         code: "USD 1$,2$ ",
         flag: "🇺🇸",
-        buy: 4.10,
-        sell: 4.28
+        buy: 4.11,
+        sell: 4.27
     },
     {
         code: "GBP Funt brytyjski",
         flag: "🇬🇧",
-        buy: 5.255,
-        sell: 5.337
+        buy: 5.265,
+        sell: 5.338
     },
     {
         code: "CHF Frank szwajcarski",
@@ -50,8 +50,8 @@ const currencies = [
     {
         code: "CAD Dolar kanadyjski",
         flag: "🇨🇦",
-        buy: 2.82,
-        sell: 2.895
+        buy: 2.814,
+        sell: 2.886
     },
     {
         code: "CZK Korona czeska ",
