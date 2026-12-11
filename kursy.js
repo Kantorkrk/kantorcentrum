@@ -2,44 +2,44 @@ const currencies = [
     {
         code: "EUR EURO",
         flag: "🇪🇺",
-        buy: 4.37, 
-        sell: 4.48
+        buy: 4.38, 
+        sell: 4.485
     },
      {
         code: "EUR >10k EURO",
         flag: "🇪🇺",
-        buy: 4.41,
-        sell: 4.464
+        buy: 4.42,
+        sell: 4.478
     },
     {
         code: "USD Dolar od 2009",
         flag: "🇺🇸",
-        buy: 4.04,
-        sell: 4.109
+        buy: 4.06,
+        sell: 4.133
     },
      {
         code: "USD old",
         flag: "🇺🇸",
-        buy: 4.015,
-        sell: 4.089
+        buy: 4.025,
+        sell: 4.122
     },
 {
         code: "USD 1$,2$ ",
         flag: "🇺🇸",
-        buy: 4.11,
+        buy: 4.12,
         sell: 4.27
     },
     {
         code: "GBP Funt brytyjski",
         flag: "🇬🇧",
         buy: 5.265,
-        sell: 5.338
+        sell: 5.36
     },
     {
         code: "CHF Frank szwajcarski",
         flag: "🇨🇭",
         buy: 4.73,
-        sell: 4.829
+        sell: 4.834
     },
     {
         code: "AUD Dolar australijski ",
@@ -51,13 +51,13 @@ const currencies = [
         code: "CAD Dolar kanadyjski",
         flag: "🇨🇦",
         buy: 2.814,
-        sell: 2.886
+        sell: 2.889
     },
     {
         code: "CZK Korona czeska ",
         flag: "🇨🇿",
-        buy: 0.1772,
-        sell: 0.1833
+        buy: 0.1774,
+        sell: 0.1834
     },
     {
         code: "DKK Korona duńska",
@@ -93,13 +93,13 @@ const currencies = [
     code: "AED Dirham ZEA  ",
     flag: "🇦🇪",
     buy: 1.03, 
-    sell: 1.134
+    sell: 1.135
 },
 {
     code: "ALL Lek albański",
     flag: "🇦🇱",
     buy: 0.0477,
-    sell: 0.0501
+    sell: 0.0502
 },
 {
     code: "AMD Dram armeński",
@@ -334,7 +334,7 @@ const currencies = [
     code: "MAD Dirham marokański",
     flag: "🇲🇦",
     buy: 0.421,
-    sell: 0.462
+    sell: 0.463
 },
 {
     code: "MDL Lej mołdawski",
