@@ -2,62 +2,62 @@ const currencies = [
     {
         code: "EUR EURO",
         flag: "🇪🇺",
-        buy: 4.38, 
-        sell: 4.485
+        buy: 4.39, 
+        sell: 4.488
     },
      {
         code: "EUR >10k EURO",
         flag: "🇪🇺",
         buy: 4.42,
-        sell: 4.478
+        sell: 4.475
     },
     {
         code: "USD Dolar od 2009",
         flag: "🇺🇸",
-        buy: 4.06,
-        sell: 4.133
+        buy: 4.07,
+        sell: 4.159
     },
      {
         code: "USD old",
         flag: "🇺🇸",
-        buy: 4.025,
-        sell: 4.122
+        buy: 4.045,
+        sell: 4.148
     },
 {
         code: "USD 1$,2$ ",
         flag: "🇺🇸",
-        buy: 4.12,
-        sell: 4.27
+        buy: 4.13,
+        sell: 4.28
     },
     {
         code: "GBP Funt brytyjski",
         flag: "🇬🇧",
-        buy: 5.265,
-        sell: 5.36
+        buy: 5.27,
+        sell: 5.347
     },
     {
         code: "CHF Frank szwajcarski",
         flag: "🇨🇭",
-        buy: 4.73,
-        sell: 4.834
+        buy: 4.74,
+        sell: 4.83
     },
     {
         code: "AUD Dolar australijski ",
         flag: "🇦🇺",
-        buy: 2.635, 
-        sell: 2.728
+        buy: 2.636, 
+        sell: 2.726
     },
     {
         code: "CAD Dolar kanadyjski",
         flag: "🇨🇦",
-        buy: 2.814,
+        buy: 2.824,
         sell: 2.889
     },
     {
         code: "CZK Korona czeska ",
         flag: "🇨🇿",
         buy: 0.1774,
-        sell: 0.1834
+        sell: 0.1833
     },
     {
         code: "DKK Korona duńska",
@@ -68,13 +68,13 @@ const currencies = [
     {
         code: "NOK Korona norweska",
         flag: "🇳🇴",
-        buy: 0.353,
-        sell: 0.369
+        buy: 0.354,
+        sell: 0.368
     },
     {
         code: "SEK Korona szwedzka ",
         flag: "🇸🇪",
-        buy: 0.347,
+        buy: 0.351,
         sell: 0.376
     },
     {
@@ -93,7 +93,7 @@ const currencies = [
     code: "AED Dirham ZEA  ",
     flag: "🇦🇪",
     buy: 1.03, 
-    sell: 1.135
+    sell: 1.136
 },
 {
     code: "ALL Lek albański",
@@ -477,8 +477,8 @@ const currencies = [
 {
     code: "THB",
     flag: "🇹🇭",
-    buy: 0.1216,
-    sell: 0.1266
+    buy: 0.1222,
+    sell: 0.1277
 },
 {
     code: "TJS",
