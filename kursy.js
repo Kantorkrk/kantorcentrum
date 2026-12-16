@@ -2,56 +2,56 @@ const currencies = [
     {
         code: "EUR EURO",
         flag: "🇪🇺",
-        buy: 4.39, 
+        buy: 4.4, 
         sell: 4.487
     },
      {
         code: "EUR >10k EURO",
         flag: "🇪🇺",
         buy: 4.42,
-        sell: 4.475
+        sell: 4.478
     },
     {
         code: "USD Dolar od 2009",
         flag: "🇺🇸",
         buy: 4.07,
-        sell: 4.188
+        sell: 4.187
     },
      {
         code: "USD old",
         flag: "🇺🇸",
         buy: 4.045,
-        sell: 4.175
+        sell: 4.174
     },
 {
         code: "USD 1$,2$ ",
         flag: "🇺🇸",
-        buy: 4.13,
+        buy: 4.15,
         sell: 4.28
     },
     {
         code: "GBP Funt brytyjski",
         flag: "🇬🇧",
         buy: 5.27,
-        sell: 5.347
+        sell: 5.346
     },
     {
         code: "CHF Frank szwajcarski",
         flag: "🇨🇭",
-        buy: 4.74,
-        sell: 4.83
+        buy: 4.73,
+        sell: 4.827
     },
     {
         code: "AUD Dolar australijski ",
         flag: "🇦🇺",
-        buy: 2.636, 
-        sell: 2.726
+        buy: 2.616, 
+        sell: 2.719
     },
     {
         code: "CAD Dolar kanadyjski",
         flag: "🇨🇦",
         buy: 2.824,
-        sell: 2.889
+        sell: 2.898
     },
     {
         code: "CZK Korona czeska ",
@@ -280,7 +280,7 @@ const currencies = [
     code: "JOD Dinar jordański",
     flag: "🇯🇴",
     buy: 5.11,
-    sell: 5.65
+    sell: 5.67
 },
 {
     code: "JMD Dolar jamajski",
@@ -333,8 +333,8 @@ const currencies = [
 {
     code: "MAD Dirham marokański",
     flag: "🇲🇦",
-    buy: 0.421,
-    sell: 0.463
+    buy: 0.422,
+    sell: 0.465
 },
 {
     code: "MDL Lej mołdawski",
@@ -382,13 +382,13 @@ const currencies = [
     code: "MXN Peso meksykańskie",
     flag: "🇲🇽",
     buy: 0.211,
-    sell: 0.244
+    sell: 0.243
 },
 {
     code: "MYR Ringgit malezyjski ",
     flag: "🇲🇾",
     buy: 0.95,
-    sell: 1.057
+    sell: 1.058
 },
     {
     code: "NAD Dolar namibijski ",
@@ -406,7 +406,7 @@ const currencies = [
     code: "NZD Dolar nowozelandzki",
     flag: "🇳🇿",
     buy: 2.22,
-    sell: 2.365
+    sell: 2.368
 },
 {
     code: "OMR Rial omański",
@@ -435,8 +435,8 @@ const currencies = [
 {
     code: "RON Lej rumuński",
     flag: "🇷🇴",
-    buy: 0.812,
-    sell: 0.868
+    buy: 0.813,
+    sell: 0.866
 },
 {
     code: "RUB Rubel rosyjski",
@@ -448,7 +448,7 @@ const currencies = [
     code: "RSD Dinar serbski ",
     flag: "🇷🇸",
     buy: 0.0367,
-    sell: 0.0405
+    sell: 0.0404
 },
 {
     code: "QAR Rial katarski ",
@@ -460,25 +460,25 @@ const currencies = [
     code: "SAR Rial saudyjski",
     flag: "🇸🇦",
     buy: 0.99,
-    sell: 1.105
+    sell: 1.11
 },
     {
     code: "SCR Rupia seszelska ",
     flag: "🇸🇨",
     buy: 0.275,
-    sell: 0.379
+    sell: 0.378
 },
     {
     code: "SGD",
     flag: "🇸🇬",
-    buy: 3.03,
-    sell: 3.24
+    buy: 3.06,
+    sell: 3.26
 },
 {
     code: "THB",
     flag: "🇹🇭",
     buy: 0.1222,
-    sell: 0.1277
+    sell: 0.1276
 },
 {
     code: "TJS",
@@ -496,7 +496,7 @@ const currencies = [
     code: "TRY",
     flag: "🇹🇷",
     buy: 0.0801,
-    sell: 0.0877
+    sell: 0.0874
 },
 {
     code: "TTD",
