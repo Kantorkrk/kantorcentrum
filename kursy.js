@@ -3,7 +3,7 @@ const currencies = [
         code: "EUR EURO",
         flag: "🇪🇺",
         buy: 4.39, 
-        sell: 4.488
+        sell: 4.487
     },
      {
         code: "EUR >10k EURO",
@@ -15,13 +15,13 @@ const currencies = [
         code: "USD Dolar od 2009",
         flag: "🇺🇸",
         buy: 4.07,
-        sell: 4.159
+        sell: 4.188
     },
      {
         code: "USD old",
         flag: "🇺🇸",
         buy: 4.045,
-        sell: 4.148
+        sell: 4.175
     },
 {
         code: "USD 1$,2$ ",
