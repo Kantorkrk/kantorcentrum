@@ -2,44 +2,44 @@ const currencies = [
     {
         code: "EUR EURO",
         flag: "🇪🇺",
-        buy: 4.4, 
-        sell: 4.485
+        buy: 4.36, 
+        sell: 4.46
     },
      {
         code: "EUR >10k EURO",
         flag: "🇪🇺",
-        buy: 4.42,
-        sell: 4.47
+        buy: 4.402,
+        sell: 4.445
     },
     {
         code: "USD Dolar od 2009",
         flag: "🇺🇸",
-        buy: 4.08,
-        sell: 4.184
+        buy: 4.09,
+        sell: 4.169
     },
      {
         code: "USD old",
         flag: "🇺🇸",
-        buy: 4.045,
-        sell: 4.176
+        buy: 4.06,
+        sell: 4.135
     },
 {
         code: "USD 1$,2$ ",
         flag: "🇺🇸",
         buy: 4.15,
-        sell: 4.28
+        sell: 4.29
     },
     {
         code: "GBP Funt brytyjski",
         flag: "🇬🇧",
-        buy: 5.27,
-        sell: 5.346
+        buy: 5.23,
+        sell: 5.319
     },
     {
         code: "CHF Frank szwajcarski",
         flag: "🇨🇭",
         buy: 4.73,
-        sell: 4.827
+        sell: 4.815
     },
     {
         code: "AUD Dolar australijski ",
@@ -388,7 +388,7 @@ const currencies = [
     code: "MYR Ringgit malezyjski ",
     flag: "🇲🇾",
     buy: 0.95,
-    sell: 1.058
+    sell: 1.065
 },
     {
     code: "NAD Dolar namibijski ",
@@ -472,13 +472,13 @@ const currencies = [
     code: "SGD",
     flag: "🇸🇬",
     buy: 3.06,
-    sell: 3.26
+    sell: 3.27
 },
 {
     code: "THB",
     flag: "🇹🇭",
-    buy: 0.1222,
-    sell: 0.1276
+    buy: 0.1232,
+    sell: 0.1286
 },
 {
     code: "TJS",
